@@ -77,11 +77,11 @@ const Footer = () => {
           <FadeUp delay={0.2} className="md:col-span-3 flex flex-col gap-4">
             <h4 className="text-white font-semibold mb-2">Say Hello</h4>
             <motion.a 
-              href="mailto:info@visioncodex.com" 
+              href="mailto:info@visioncodex.in" 
               whileHover={{ x: 5, color: "#ffffff" }}
               className="text-white/50 text-sm transition-colors"
             >
-              info@visioncodex.com
+              info@visioncodex.in
             </motion.a>
             <motion.a 
               href="tel:+919429806474" 
